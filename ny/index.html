@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Зустріньте 2027-й з голлівудською усмішкою 🎄</title>
+<meta name="description" content="Новорічна ціна на композитні вініри в Києві: 18 вінірів за 1 день — 39 990 грн. Київ, пров. Лабораторний, 6.">
+<meta property="og:title" content="Зустріньте 2027-й з голлівудською усмішкою 🎄">
+<meta property="og:description" content="18 вінірів за 1 день — 39 990 грн. Київ, пров. Лабораторний, 6.">
+<meta property="og:image" content="https://viniry-kyiv.github.io/img/786aa03a.jpg">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4a0c18">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Новорічна версія квізу вінірів (03.12.2026): бордо + шампань/золото, сніг і гірлянда.
+   Логіка, ліди, піксель і воронка — як у /index.html; відрізняється quiz:'viniry-kyiv-ny'. */
+:root{--bg:#4a0c18;--bg2:#3a0912;--card:#5d1323;--card2:#6e1a2c;--line:#8a3343;--btn:#d8b26a;--btn2:#e8c784;--btntxt:#3a0912;--accent:#ffd98a;--gold:#e7c27a;--txt:#ffffff;--muted:#e6c9cd;--sel:#ffd98a;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:Manrope,Montserrat,system-ui,sans-serif;background:var(--bg);background-image:radial-gradient(1200px 600px at 80% -10%,rgba(231,194,122,.16),transparent 60%),radial-gradient(900px 500px at -10% 110%,rgba(255,255,255,.06),transparent 60%);background-attachment:fixed;color:var(--txt);-webkit-font-smoothing:antialiased;line-height:1.35}
+button{font-family:inherit}
+a{color:inherit}
+.app{min-height:100dvh;display:flex;flex-direction:column;position:relative;z-index:1}
+/* гірлянда вгорі */
+.garland{position:fixed;top:4px;left:0;right:0;height:16px;z-index:19;pointer-events:none;
+  background:radial-gradient(circle at 12px 9px,#ff5b5b 0 4px,transparent 5px) 0 0/96px 16px repeat-x,
+             radial-gradient(circle at 36px 11px,#ffd36e 0 4px,transparent 5px) 0 0/96px 16px repeat-x,
+             radial-gradient(circle at 60px 9px,#ffffff 0 4px,transparent 5px) 0 0/96px 16px repeat-x,
+             radial-gradient(circle at 84px 11px,#7fd3ff 0 4px,transparent 5px) 0 0/96px 16px repeat-x;
+  filter:drop-shadow(0 0 4px rgba(255,220,140,.75));animation:blink 2.4s ease-in-out infinite}
+.garland:before{content:"";position:absolute;left:0;right:0;top:4px;height:2px;background:rgba(0,0,0,.35)}
+@keyframes blink{50%{opacity:.62}}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.progress{position:fixed;top:0;left:0;right:0;height:4px;background:rgba(255,255,255,.14);z-index:20}
+.progress i{display:block;height:100%;width:0;background:var(--gold);transition:width .35s}
+.step{display:none;flex:1;flex-direction:column}
+.step.on{display:flex}
+.split{flex:1;display:grid;grid-template-columns:1fr 1fr;min-height:100vh;min-height:100dvh}
+.split .media{position:relative;background:#000}
+.split .media img{width:100%;height:100%;object-fit:cover;display:block}
+.ribbon{position:absolute;left:16px;top:28px;background:linear-gradient(135deg,#f3dba6,#d8b26a);color:#5a0f1e;font-weight:800;font-size:13px;letter-spacing:.06em;padding:9px 14px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.split .body{display:flex;flex-direction:column;justify-content:center;padding:56px 64px 40px;position:relative}
+.kicker{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;background:rgba(231,194,122,.14);border:1px solid rgba(231,194,122,.45);color:var(--accent);border-radius:999px;padding:7px 14px;font-size:12px;font-weight:800;letter-spacing:.07em;margin-bottom:16px}
+h1{font-size:34px;font-weight:800;line-height:1.18;margin-bottom:20px}
+h1 em{font-style:normal;color:var(--accent)}
+h2{font-size:30px;font-weight:700;line-height:1.2;text-align:center;margin-bottom:12px}
+.lead{font-size:18px;color:var(--txt);line-height:1.6;margin-bottom:24px;white-space:pre-line}
+.desc{text-align:center;color:var(--txt);font-size:17px;line-height:1.5;max-width:720px;margin:0 auto 26px}
+.benefit{display:inline-flex;align-items:center;gap:14px;background:linear-gradient(135deg,rgba(243,219,166,.16),rgba(216,178,106,.08));border:1px solid rgba(231,194,122,.55);border-radius:12px;padding:14px 18px;margin-bottom:18px;font-weight:700;font-size:15px}
+.benefit .pc{width:34px;height:34px;border-radius:8px;background:rgba(255,217,138,.18);display:grid;place-items:center;font-size:19px}
+.benefit s{color:var(--muted);font-weight:500;margin-left:4px;white-space:nowrap}
+.addr{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);margin-bottom:26px}
+.addr b{color:#fff;font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(180deg,var(--btn2),var(--btn));color:var(--btntxt);border:0;border-radius:10px;padding:18px 40px;font-size:15px;font-weight:800;letter-spacing:.04em;cursor:pointer;text-decoration:none;transition:filter .2s,transform .1s;min-height:56px;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.btn:hover{filter:brightness(1.06)}
+.btn:active{transform:scale(.98)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn.wide{width:100%;max-width:340px}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(231,194,122,.6);box-shadow:none}
+.foot{margin-top:auto;padding-top:28px;font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+.foot a{color:var(--muted);text-decoration:none}
+.qwrap{flex:1;display:flex;flex-direction:column;padding:48px 24px 110px;max-width:1180px;width:100%;margin:0 auto}
+.qsplit{flex:1;display:grid;grid-template-columns:1fr 1fr;min-height:100vh;min-height:100dvh}
+.qsplit .media img{width:100%;height:100%;object-fit:cover;display:block}
+.qsplit .media{background:var(--bg2);position:relative}
+.qsplit .body{display:flex;flex-direction:column;justify-content:center;padding:56px 64px 110px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.opt{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 18px;cursor:pointer;font-size:15px;font-weight:500;transition:background .15s,border-color .15s;user-select:none;min-height:66px}
+.opt:hover{background:var(--card2)}
+.opt .dot{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid #d9a8b0;display:grid;place-items:center}
+.opt.sel{border-color:var(--sel);background:var(--card2)}
+.opt.sel .dot{border-color:var(--sel)}
+.opt.sel .dot:after{content:"";width:9px;height:9px;border-radius:50%;background:var(--sel)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:1040px;margin:0 auto;width:100%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;transition:border-color .15s,transform .15s}
+.card img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.card .cap{padding:12px 12px;font-size:13px;font-weight:500;min-height:44px;display:flex;align-items:center}
+.card.opt{display:block;padding:0;min-height:0;gap:0}
+.card.sel{border-color:var(--sel);box-shadow:0 0 0 2px var(--sel) inset}
+.card:hover{transform:translateY(-2px)}
+.gallery .card{cursor:default}
+.gallery .card:hover{transform:none}
+.nav{position:fixed;left:0;right:0;bottom:0;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:linear-gradient(to top,rgba(74,12,24,.98),rgba(74,12,24,.7),transparent);z-index:15;pointer-events:none}
+.nav>*{pointer-events:auto}
+.nav[hidden]{display:none}
+.badge{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid rgba(231,194,122,.5);border-radius:12px;padding:10px 14px;font-weight:700;font-size:13px}
+.badge .pc{width:28px;height:28px;border-radius:8px;background:rgba(255,217,138,.18);display:grid;place-items:center}
+.navbtns{display:flex;gap:10px;align-items:center}
+.back{background:transparent;border:0;color:#d9a8b0;font-size:22px;cursor:pointer;padding:12px 16px}
+.next{min-width:100px;padding:0 34px;height:54px;border-radius:10px;border:0;background:linear-gradient(180deg,var(--btn2),var(--btn));color:var(--btntxt);font-size:22px;font-weight:800;cursor:pointer}
+.next[disabled]{opacity:.4;cursor:not-allowed}
+.form{max-width:360px;margin:0 auto;width:100%;display:flex;flex-direction:column;gap:12px}
+.inp{width:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;color:#fff;font-size:15px;padding:0 16px;height:52px;outline:0;font-family:inherit}
+.inp::placeholder{color:#d2a7ae}
+.inp:focus{border-color:var(--sel)}
+.inp.err{border-color:#ff8a80}
+.phone{display:flex;gap:8px}
+.phone .cc{flex:none;height:52px;display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 14px;font-weight:600;font-size:15px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:12px;color:var(--muted);line-height:1.4;cursor:pointer}
+.consent input{margin-top:2px;accent-color:#d8b26a;width:16px;height:16px}
+.consent a{color:var(--muted)}
+.errmsg{color:#ffc2bd;font-size:13px;min-height:18px}
+.linkbtn{background:none;border:0;color:var(--muted);font-size:14px;cursor:pointer;padding:10px;text-decoration:underline;text-underline-offset:3px}
+.linkbtn:hover{color:#fff}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
+.formaddr{display:flex;justify-content:center;align-items:center;gap:8px;font-size:14px;color:var(--muted);margin:-12px auto 22px;text-align:center}
+.formaddr b{color:#fff}
+.finish .body{text-align:center;align-items:center}
+.finish h1{text-align:center}
+.finish .lead{text-align:center}
+.finish .addr{justify-content:center}
+.finish .media img{object-fit:contain;background:var(--bg2)}
+.finbtns{display:flex;flex-direction:column;gap:10px;align-items:center;width:100%}
+.spin{width:22px;height:22px;border:3px solid rgba(58,9,18,.35);border-top-color:#3a0912;border-radius:50%;animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media (max-width:860px){
+  .split,.qsplit{grid-template-columns:1fr;min-height:auto}
+  .split .media{height:62vw;max-height:440px}
+  .qsplit .media{height:64vw;max-height:360px}
+  .split .media img,.qsplit .media img{object-position:var(--pos,50% 30%)}
+  .split .body,.qsplit .body{padding:24px 20px 150px}
+  .ribbon{top:22px;left:12px;font-size:12px;padding:7px 11px}
+  h1{font-size:26px;margin-bottom:14px}
+  h2{font-size:22px}
+  .lead{font-size:16px;margin-bottom:18px}
+  .qwrap{padding:30px 16px 150px}
+  .opts{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr 1fr;gap:10px}
+  .card .cap{font-size:12px;padding:10px}
+  .nav{padding:12px 14px;flex-wrap:wrap}
+  .badge{font-size:12px;padding:8px 10px}
+  .next{height:50px;padding:0 28px}
+  .btn.wide{max-width:none}
+  .benefit{margin-bottom:14px}
+  .addr{margin-bottom:20px}
+  .finish .media{height:auto;max-height:none}
+  .finish .media img{height:auto}
+  /* телефон: панель зі стрілками йде одразу ПІСЛЯ відповідей, а не поверх них */
+  .app{min-height:0}
+  .qwrap{padding-bottom:16px}
+  .qsplit .body{padding-bottom:16px}
+  .nav{position:static;background:none;padding:4px 16px 28px;flex-wrap:nowrap}
+}
+@media (max-width:860px) and (max-height:700px){
+  .split .media{height:min(62vw,36vh)}
+  .qsplit .media{height:min(64vw,32vh)}
+  .finish .media{height:auto}
+  .kicker{margin-bottom:10px}
+}
+@media (max-width:860px) and (max-height:520px){
+  .split .media{height:22vh}
+  .split .body{padding-top:14px}
+  h1{font-size:22px;margin-bottom:10px}
+  .lead{font-size:15px;margin-bottom:10px}
+  .benefit{margin-bottom:10px;padding:10px 14px}
+  .addr{margin-bottom:12px}
+}
+@media (prefers-reduced-motion:reduce){ #snow{display:none} .garland{animation:none} }
+</style>
+</head>
+<body>
+<div class="progress"><i id="bar"></i></div>
+<div class="garland" aria-hidden="true"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="app" id="app">
+
+<!-- 0 START -->
+<section class="step on" data-step="start">
+  <div class="split">
+    <div class="media" style="--pos:50% 28%"><img src="../img/786aa03a.webp" srcset="../img/786aa03a-640.webp 640w, ../img/786aa03a.webp 1000w" sizes="(max-width:860px) 100vw, 50vw" alt="До і після встановлення вінірів" fetchpriority="high" decoding="async"><div class="ribbon">🎄 НОВОРІЧНА ЦІНА</div></div>
+    <div class="body">
+      <div class="kicker">✨ ВСТИГНІТЬ ДО НОВОГО РОКУ</div>
+      <h1>Зустріньте 2027-й з <em>голлівудською усмішкою</em> 🎄</h1>
+      <p class="lead">✨ 18 вінірів за 1 день
+✨ Форму й відтінок підбираємо під ваше обличчя
+✨ Новорічні фото, на яких хочеться усміхатися</p>
+      <div class="benefit"><span class="pc">🎁</span><span>39 990 грн за 18 вінірів <s>80 000 грн</s></span></div>
+      <div class="addr">📍 <span>Клініка: <b>Київ, пров. Лабораторний, 6</b></span></div>
+      <div><button class="btn wide" data-next>ХОЧУ УСМІШКУ ДО СВЯТ</button></div>
+      <div class="foot">
+        <span>Короткий тест — 3 питання, менше хвилини</span>
+        <a href="tel:+380938422406">Телефон клініки: +380 (93) 842 24 06</a>
+        <a href="../privacy.html" target="_blank" rel="noopener">Політика конфіденційності</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 1 GALLERY -->
+<section class="step" data-step="gallery" data-q="Приклади робіт">
+  <div class="qwrap gallery">
+    <h2>ПРИКЛАДИ РОБІТ ✨</h2>
+    <p class="desc">Так виглядають усмішки наших пацієнтів після встановлення вінірів. Погортайте приклади та натисніть «Далі» 🎄</p>
+    <div class="cards">
+      <div class="card"><img src="../img/9f1a01cf.webp" alt="Кейс 1" loading="lazy"><div class="cap">Кейс 1</div></div>
+      <div class="card"><img src="../img/4095cef3.webp" alt="Кейс 2" loading="lazy"><div class="cap">Кейс 2</div></div>
+      <div class="card"><img src="../img/e91ab2d7.webp" alt="Кейс 3" loading="lazy"><div class="cap">Кейс 3</div></div>
+      <div class="card"><img src="../img/1d7397fb.webp" alt="Кейс 4" loading="lazy"><div class="cap">Кейс 4</div></div>
+      <div class="card"><img src="../img/539f9e67.webp" alt="Кейс 5" loading="lazy"><div class="cap">Кейс 5</div></div>
+      <div class="card"><img src="../img/6a23a8a3.webp" alt="Кейс 6" loading="lazy"><div class="cap">Кейс 6</div></div>
+      <div class="card"><img src="../img/81ad5803.webp" alt="Кейс 7" loading="lazy"><div class="cap">Кейс 7</div></div>
+      <div class="card"><img src="../img/229d54a0.webp" alt="Кейс 8" loading="lazy"><div class="cap">Кейс 8</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 Q1 -->
+<section class="step" data-step="q1" data-q="Що для вас найважливіше в результаті?" data-required>
+  <div class="qsplit">
+    <div class="media" style="--pos:50% 18%"><img src="../img/2c67162c.webp" alt="" loading="lazy"></div>
+    <div class="body">
+      <h2>Що для вас найважливіше в новій усмішці?</h2>
+      <div class="opts" style="margin-top:22px">
+        <div class="opt" data-v="Щоб виглядало максимально природно"><span class="dot"></span>Щоб виглядало максимально природно</div>
+        <div class="opt" data-v="Щоб зробили за один візит"><span class="dot"></span>Щоб зробили за один візит</div>
+        <div class="opt" data-v="Щоб не обточували здорові зуби"><span class="dot"></span>Щоб не обточували здорові зуби</div>
+        <div class="opt" data-v="Щоб служило якомога довше"><span class="dot"></span>Щоб служило якомога довше</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 Q2 cards -->
+<section class="step" data-step="q2" data-q="Що вас найбільше турбує в посмішці?" data-required>
+  <div class="qwrap">
+    <h2>Що б ви хотіли змінити до свят? 🎁</h2>
+    <div class="cards" style="margin-top:22px">
+      <div class="card opt" data-v="Колір зубів, жовтизна"><img src="../img/82df0603.webp" alt="" loading="lazy"><div class="cap">Колір зубів, жовтизна</div></div>
+      <div class="card opt" data-v="Щілини між зубами"><img src="../img/423b5664.webp" alt="" loading="lazy"><div class="cap">Щілини між зубами</div></div>
+      <div class="card opt" data-v="Форма або розмір зубів"><img src="../img/cb0370b5.webp" alt="" loading="lazy"><div class="cap">Форма або розмір зубів</div></div>
+      <div class="card opt" data-v="Сколи та стерті краї"><img src="../img/c653936a.webp" alt="" loading="lazy"><div class="cap">Сколи та стерті краї</div></div>
+      <div class="card opt" data-v="Просто хочу ідеальну посмішку"><img src="../img/2b118f04.webp" alt="" loading="lazy"><div class="cap">Просто хочу ідеальну посмішку</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 Q3 -->
+<section class="step" data-step="q3" data-q="Коли хочете нову усмішку?" data-required>
+  <div class="qsplit">
+    <div class="media" style="--pos:50% 4%"><img src="../img/cb23c35a.webp" alt="" loading="lazy"></div>
+    <div class="body">
+      <h2>Коли хочете нову усмішку? 🎄</h2>
+      <div class="opts" style="margin-top:22px">
+        <div class="opt" data-v="Ще до Нового року 🎄"><span class="dot"></span>Ще до Нового року 🎄</div>
+        <div class="opt" data-v="Одразу після свят, у січні"><span class="dot"></span>Одразу після свят, у січні</div>
+        <div class="opt" data-v="Протягом 2–3 місяців"><span class="dot"></span>Протягом 2–3 місяців</div>
+        <div class="opt" data-v="Поки просто дізнаюсь ціну"><span class="dot"></span>Поки просто дізнаюсь ціну</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 FORM -->
+<section class="step" data-step="form">
+  <div class="qwrap" style="justify-content:center">
+    <h2>Куди надіслати запрошення на консультацію?</h2>
+    <p class="desc">🎁 Новорічна ціна: 18 вінірів за 39 990 грн. Залиште контакти — адміністратор зателефонує й підбере зручний час, щоб ви встигли до свят</p>
+    <div class="formaddr">📍 <span>Клініка: <b>Київ, пров. Лабораторний, 6</b></span></div>
+    <form class="form" id="leadForm" novalidate>
+      <input class="inp" id="name" name="name" placeholder="Ім'я" autocomplete="given-name" maxlength="60">
+      <div class="phone">
+        <div class="cc">🇺🇦 +380</div>
+        <input class="inp" id="phone" name="phone" type="tel" inputmode="numeric" placeholder="0xx xxx xxxx*" autocomplete="tel">
+      </div>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off">
+      <label class="consent"><input type="checkbox" id="consent" checked> <span>Я погоджуюсь з <a href="../privacy.html" target="_blank" rel="noopener">політикою конфіденційності</a> та правилами використання *</span></label>
+      <div class="errmsg" id="err"></div>
+      <button class="btn wide" type="submit" id="submitBtn">🎄 Отримати запрошення</button>
+      <button class="linkbtn" type="button" id="formBack">← Назад до питань</button>
+    </form>
+  </div>
+</section>
+
+<!-- 6 FINISH -->
+<section class="step finish" data-step="finish">
+  <div class="split">
+    <div class="media"><img src="../img/396cfbcf.webp" alt="Відгуки пацієнтів" loading="lazy"></div>
+    <div class="body">
+      <h1>Дякуємо! Заявку прийнято 🎄</h1>
+      <p class="lead">Адміністратор зателефонує вам найближчим часом і запропонує зручний час візиту — ще до свят. Гарного дня! ✨</p>
+      <div class="benefit"><span class="pc">🎁</span><span>39 990 грн за 18 вінірів</span></div>
+      <div class="addr">📍 <span>Чекаємо вас: <b>Київ, пров. Лабораторний, 6</b></span></div>
+      <div class="finbtns">
+        <a class="btn wide" href="https://www.google.com/maps/search/?api=1&query=%D0%9A%D0%B8%D1%97%D0%B2%2C%20%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B2%D1%83%D0%BB%D0%BE%D0%BA%2C%206" target="_blank" rel="noopener">📍 Як дістатися</a>
+        <a class="btn wide ghost" href="https://dentalclinic.in.ua/" target="_blank" rel="noopener">Перейти на сайт клініки</a>
+      </div>
+      <div class="foot"><a href="tel:+380938422406">Телефон клініки: +380 (93) 842 24 06</a></div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<div class="nav" id="nav" hidden>
+  <div class="badge"><span class="pc">🎁</span><span>39 990 грн за 18 вінірів</span></div>
+  <div class="navbtns">
+    <button class="back" id="back" aria-label="Назад">←</button>
+    <button class="next" id="next" aria-label="Далі">→</button>
+  </div>
+</div>
+
+<script>
+/* ===== CONFIG ===== */
+const CFG = {
+  endpoint: 'https://script.google.com/macros/s/AKfycbw5BtgnUHJdTEUTYQdDI6G84snyE8jbG7zEQVZ1vUp6yWDZ8j4t2Qu7SrFLGTa_l8fUFA/exec',
+  pixel: '1018299044180559',
+  quiz: 'viniry-kyiv-ny'
+};
+/* ===== PIXEL (тільки на бойовому домені — тести з localhost не потрапляють у Meta) ===== */
+const PROD = location.hostname === 'viniry-kyiv.github.io';
+if (PROD) {
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', CFG.pixel); fbq('track', 'PageView');
+document.write('<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id='+CFG.pixel+'&ev=PageView&noscript=1"></noscript>');
+} else { window.fbq = function(){}; }
+
+/* ===== SNOW (легкий canvas, вимикається при prefers-reduced-motion) ===== */
+(function(){
+  const c=document.getElementById('snow'); if(!c||!c.getContext) return;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const x=c.getContext('2d'); let W=0,H=0,dpr=Math.min(window.devicePixelRatio||1,2),fl=[];
+  function size(){ W=innerWidth; H=innerHeight; c.width=W*dpr; c.height=H*dpr; x.setTransform(dpr,0,0,dpr,0,0);
+    const n=Math.round(Math.min(70,W*H/16000)); fl=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,r:1+Math.random()*2.4,s:.3+Math.random()*.9,a:Math.random()*6.3,o:.35+Math.random()*.5})); }
+  size(); addEventListener('resize',size);
+  let last=0;
+  (function tick(t){ requestAnimationFrame(tick); if(document.hidden||t-last<33) return; last=t;
+    x.clearRect(0,0,W,H);
+    for(const f of fl){ f.y+=f.s; f.a+=.01; f.x+=Math.sin(f.a)*.35; if(f.y>H+4){f.y=-4;f.x=Math.random()*W;}
+      x.globalAlpha=f.o; x.beginPath(); x.arc(f.x,f.y,f.r,0,6.283); x.fillStyle='#fff'; x.fill(); }
+  })(0);
+})();
+
+/* ===== STATE ===== */
+const steps=[...document.querySelectorAll('.step')];
+const answers={};
+let cur=0;
+const bar=document.getElementById('bar'), nav=document.getElementById('nav'), nextBtn=document.getElementById('next'), backBtn=document.getElementById('back');
+const utm={}; new URLSearchParams(location.search).forEach((v,k)=>{ if(/^(utm_|fbclid|ad_|adset_|campaign_)/.test(k)) utm[k]=v; });
+try{ const s=sessionStorage.getItem('utm_ny'); if(s&&!Object.keys(utm).length) Object.assign(utm,JSON.parse(s)); else if(Object.keys(utm).length) sessionStorage.setItem('utm_ny',JSON.stringify(utm)); }catch(e){}
+
+/* ===== ВОРОНКА: кожен крок один раз за візит -> лист «Квіз воронка» (той самий Apps Script) ===== */
+const SID=(()=>{ try{ let v=sessionStorage.getItem('qsid_ny'); if(!v){ v='ny'+Date.now().toString(36)+Math.random().toString(36).slice(2,7); sessionStorage.setItem('qsid_ny',v); } return v; }catch(e){ return 'nyx'+Math.random().toString(36).slice(2,9); } })();
+const tracked={};
+function track(step,detail){
+  const key=step+'|'+(detail||''); if(tracked[key]) return; tracked[key]=1;
+  if(!PROD){ (window.__track=window.__track||[]).push(key); return; }
+  const body=JSON.stringify({type:'funnel',quiz:CFG.quiz,sid:SID,step:step,detail:detail||'',utm_term:utm.utm_term||'',utm_content:utm.utm_content||'',mobile:/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)?1:0,ts:Math.floor(Date.now()/1000)});
+  try{ if(navigator.sendBeacon&&navigator.sendBeacon(CFG.endpoint,new Blob([body],{type:'text/plain;charset=utf-8'}))) return; }catch(e){}
+  try{ fetch(CFG.endpoint,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:body,keepalive:true}); }catch(e){}
+}
+
+function show(i,push=true){
+  cur=i; steps.forEach((s,k)=>s.classList.toggle('on',k===i));
+  const s=steps[i], name=s.dataset.step;
+  const isQ=!(name==='start'||name==='finish'||name==='form');
+  nav.hidden=!isQ;
+  bar.style.width=Math.round((i)/(steps.length-1)*100)+'%';
+  if(isQ){ nextBtn.disabled=('required' in s.dataset) && !answers[s.dataset.q]; }
+  window.scrollTo(0,0);
+  if(name==='form') setTimeout(()=>document.getElementById('name').focus(),200);
+  if(push) history.pushState({i},'','#'+name); else history.replaceState({i},'','#'+name);
+  track('view_'+name);
+}
+window.addEventListener('popstate',e=>{ const i=e.state&&typeof e.state.i==='number'?e.state.i:0; if(i<cur && steps[cur].dataset.step!=='finish') show(i,false); else history.replaceState({i:cur},'','#'+steps[cur].dataset.step); });
+document.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click',()=>{ if(cur===0) fbq('trackCustom','QuizStart'); go(cur+1); }));
+let advancing=false;
+function go(i){ show(i); }
+nextBtn.addEventListener('click',()=>{ if(!nextBtn.disabled) go(cur+1); });
+function stepBack(){ if(history.state&&typeof history.state.i==='number'&&cur>0) history.back(); else go(Math.max(0,cur-1)); }
+backBtn.addEventListener('click',stepBack);
+document.getElementById('formBack').addEventListener('click',stepBack);
+document.querySelectorAll('.step[data-q] .opt').forEach(o=>o.addEventListener('click',()=>{
+  const sec=o.closest('.step'); sec.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel')); o.classList.add('sel');
+  answers[sec.dataset.q]=o.dataset.v; nextBtn.disabled=false;
+  if(advancing) return; advancing=true;
+  setTimeout(()=>{ advancing=false; if(steps[cur]===sec) show(cur+1); },260);
+}));
+
+/* ===== PHONE MASK ===== */
+const ph=document.getElementById('phone');
+const phDigits=v=>{ let d=String(v).replace(/\D/g,''); if(d.startsWith('380')) d=d.slice(3); else if(d.startsWith('80')&&d.length>=11) d=d.slice(2); return d.startsWith('0')?d.slice(0,10):d.slice(0,9); };
+ph.addEventListener('input',()=>{ const d=phDigits(ph.value); ph.value=d.startsWith('0')? d.replace(/(\d{3})(\d{0,3})(\d{0,4})/,(m,a,b,c)=>[a,b,c].filter(Boolean).join(' ')) : d.replace(/(\d{2})(\d{0,3})(\d{0,4})/,(m,a,b,c)=>[a,b,c].filter(Boolean).join(' ')); ph.classList.remove('err'); });
+
+/* ===== SUBMIT ===== */
+const form=document.getElementById('leadForm'), err=document.getElementById('err'), btn=document.getElementById('submitBtn');
+const BTN_TXT=btn.textContent;
+let sending=false;
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(sending) return;
+  const name=document.getElementById('name').value.trim();
+  let digits=phDigits(ph.value); if(digits.startsWith('0')) digits=digits.slice(1);
+  err.textContent='';
+  if(form.website.value) return; // honeypot
+  if(digits.length!==9){ track('error','phone_short'); ph.classList.add('err'); err.textContent='Введіть номер повністю, наприклад 067 123 4567'; ph.focus(); return; }
+  if(digits[0]==='0'){ track('error','phone_zero'); ph.classList.add('err'); err.textContent='Перевірте номер: після 0 має йти код оператора (50, 63, 67, 93, 97…)'; ph.focus(); return; }
+  if(!document.getElementById('consent').checked){ track('error','consent'); err.textContent='Потрібна згода з політикою конфіденційності'; return; }
+  const phone='+380'+digits;
+  const payload={
+    source:'quiz-site', quiz:CFG.quiz, created_at:Math.floor(Date.now()/1000),
+    simpleData:{ contacts:{ name:{name:'Ім\'я',value:name}, phone:{name:'xx xxx xxxx',value:phone} },
+      answers:steps.filter(s=>s.dataset.q&&('required' in s.dataset)).map(s=>({question:s.dataset.q,answer:answers[s.dataset.q]||'[skipped]'})) },
+    utm:utm, utm_campaign:utm.utm_campaign||'', utm_term:utm.utm_term||'', utm_content:utm.utm_content||'', utm_source:utm.utm_source||'', utm_medium:utm.utm_medium||'',
+    page:location.href.split('?')[0], ua:navigator.userAgent, fbp:(document.cookie.match(/_fbp=([^;]+)/)||[])[1]||'', fbc:(document.cookie.match(/_fbc=([^;]+)/)||[])[1]||''
+  };
+  sending=true; btn.disabled=true; btn.innerHTML='<span class="spin"></span>';
+  try{
+    await fetch(CFG.endpoint,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload),keepalive:true});
+  }catch(e){ console.warn('send failed',e); }
+  try{ fbq('track','Lead',{content_name:'viniry-kyiv NY quiz'}); }catch(e){}
+  track('lead');
+  try{ localStorage.setItem('lead_sent',String(Date.now())); }catch(e){}
+  sending=false; btn.disabled=false; btn.textContent=BTN_TXT;
+  show(steps.length-1);
+});
+show(0,false);
+/* ===== PREFETCH ===== */
+window.addEventListener('load',()=>{
+  const urls=[...document.querySelectorAll('.step:not(.on) img[src]')].map(i=>i.getAttribute('src'));
+  let k=0; const next=()=>{ if(k>=urls.length) return; const im=new Image(); im.onload=im.onerror=()=>setTimeout(next,30); im.src=urls[k++]; };
+  next(); next();
+});
+</script>
+</body>
+</html>
