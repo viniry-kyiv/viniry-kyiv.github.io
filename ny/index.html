@@ -104,6 +104,12 @@ h2{font-size:30px;font-weight:700;line-height:1.2;text-align:center;margin-botto
 .errmsg{color:#ffc2bd;font-size:13px;min-height:18px}
 .linkbtn{background:none;border:0;color:var(--muted);font-size:14px;cursor:pointer;padding:10px;text-decoration:underline;text-underline-offset:3px}
 .linkbtn:hover{color:#fff}
+.pref{display:flex;flex-direction:column;gap:6px}
+.preflbl{font-size:13px;color:var(--muted)}
+.chips{display:flex;gap:8px}
+.chip{flex:1;min-height:42px;background:var(--card);border:1px solid var(--line);border-radius:10px;color:#fff;font:600 14px/1.1 inherit;font-family:inherit;cursor:pointer;padding:0 8px;transition:background .15s,border-color .15s}
+.chip:hover{background:var(--card2)}
+.chip.sel{border-color:var(--sel);background:var(--card2);box-shadow:0 0 0 1px var(--sel) inset}
 .hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
 .formaddr{display:flex;justify-content:center;align-items:center;gap:8px;font-size:14px;color:var(--muted);margin:-12px auto 22px;text-align:center}
 .formaddr b{color:#fff}
@@ -243,6 +249,7 @@ h2{font-size:30px;font-weight:700;line-height:1.2;text-align:center;margin-botto
     <div class="body">
       <h2>Коли хочете нову усмішку? 🎄</h2>
       <div class="opts" style="margin-top:22px">
+        <div class="opt" data-v="Готова/ий записатись цього тижня 🔥"><span class="dot"></span>Готова/ий записатись цього тижня 🔥</div>
         <div class="opt" data-v="Ще до Нового року 🎄"><span class="dot"></span>Ще до Нового року 🎄</div>
         <div class="opt" data-v="Одразу після свят, у січні"><span class="dot"></span>Одразу після свят, у січні</div>
         <div class="opt" data-v="Протягом 2–3 місяців"><span class="dot"></span>Протягом 2–3 місяців</div>
@@ -264,6 +271,22 @@ h2{font-size:30px;font-weight:700;line-height:1.2;text-align:center;margin-botto
         <div class="cc">🇺🇦 +380</div>
         <input class="inp" id="phone" name="phone" type="tel" inputmode="numeric" placeholder="0xx xxx xxxx*" autocomplete="tel">
       </div>
+      <div class="pref" data-pref="Як зручніше зв'язатися">
+        <div class="preflbl">Як зручніше зв'язатися?</div>
+        <div class="chips">
+          <button type="button" class="chip" data-v="Дзвінок">📞 Дзвінок</button>
+          <button type="button" class="chip" data-v="Viber">Viber</button>
+          <button type="button" class="chip" data-v="Telegram">Telegram</button>
+        </div>
+      </div>
+      <div class="pref" data-pref="Коли зручно">
+        <div class="preflbl">Коли зручно?</div>
+        <div class="chips">
+          <button type="button" class="chip" data-v="Зараз">Зараз</button>
+          <button type="button" class="chip" data-v="Вдень">Вдень</button>
+          <button type="button" class="chip" data-v="Увечері">Увечері</button>
+        </div>
+      </div>
       <input class="hp" name="website" tabindex="-1" autocomplete="off">
       <label class="consent"><input type="checkbox" id="consent" checked> <span>Я погоджуюсь з <a href="../privacy.html" target="_blank" rel="noopener">політикою конфіденційності</a> та правилами використання *</span></label>
       <div class="errmsg" id="err"></div>
@@ -279,7 +302,7 @@ h2{font-size:30px;font-weight:700;line-height:1.2;text-align:center;margin-botto
     <div class="media"><img src="../img/396cfbcf.webp" alt="Відгуки пацієнтів" loading="lazy"></div>
     <div class="body">
       <h1>Дякуємо! Заявку прийнято 🎄</h1>
-      <p class="lead">Адміністратор зателефонує вам найближчим часом і запропонує зручний час візиту — ще до свят. Гарного дня! ✨</p>
+      <p class="lead" id="finLead">Адміністратор зателефонує вам найближчим часом і запропонує зручний час візиту — ще до свят. Гарного дня! ✨</p>
       <div class="benefit"><span class="pc">🎁</span><span>39 990 грн за 18 вінірів</span></div>
       <div class="addr">📍 <span>Чекаємо вас: <b>Київ, пров. Лабораторний, 6</b></span></div>
       <div class="finbtns">
@@ -383,6 +406,22 @@ const ph=document.getElementById('phone');
 const phDigits=v=>{ let d=String(v).replace(/\D/g,''); if(d.startsWith('380')) d=d.slice(3); else if(d.startsWith('80')&&d.length>=11) d=d.slice(2); return d.startsWith('0')?d.slice(0,10):d.slice(0,9); };
 ph.addEventListener('input',()=>{ const d=phDigits(ph.value); ph.value=d.startsWith('0')? d.replace(/(\d{3})(\d{0,3})(\d{0,4})/,(m,a,b,c)=>[a,b,c].filter(Boolean).join(' ')) : d.replace(/(\d{2})(\d{0,3})(\d{0,4})/,(m,a,b,c)=>[a,b,c].filter(Boolean).join(' ')); ph.classList.remove('err'); });
 
+/* ===== ЯК І КОЛИ ЗВ'ЯЗАТИСЯ (необов'язково; повторний тап знімає вибір) ===== */
+const prefs={};
+document.querySelectorAll('.pref .chip').forEach(c=>c.addEventListener('click',()=>{
+  const box=c.closest('.pref'), k=box.dataset.pref, on=!c.classList.contains('sel');
+  box.querySelectorAll('.chip').forEach(x=>x.classList.remove('sel'));
+  if(on){ c.classList.add('sel'); prefs[k]=c.dataset.v; } else delete prefs[k];
+  track('pref',k+':'+(prefs[k]||'-'));
+}));
+/* Порядок для адміна (заметка KeyCRM і Telegram): спершу «коли», потім як/коли зв'язатися, далі решта питань */
+function orderedAnswers(){
+  const qs=steps.filter(s=>s.dataset.q&&('required' in s.dataset)).map(s=>({question:s.dataset.q,answer:answers[s.dataset.q]||'[skipped]'}));
+  const when=qs.filter(a=>a.question==='Коли хочете нову усмішку?'), rest=qs.filter(a=>a.question!=='Коли хочете нову усмішку?');
+  const pr=Object.keys(prefs).map(k=>({question:k,answer:prefs[k]}));
+  return when.concat(pr,rest);
+}
+
 /* ===== SUBMIT ===== */
 const form=document.getElementById('leadForm'), err=document.getElementById('err'), btn=document.getElementById('submitBtn');
 const BTN_TXT=btn.textContent;
@@ -401,7 +440,7 @@ form.addEventListener('submit',async e=>{
   const payload={
     source:'quiz-site', quiz:CFG.quiz, created_at:Math.floor(Date.now()/1000),
     simpleData:{ contacts:{ name:{name:'Ім\'я',value:name}, phone:{name:'xx xxx xxxx',value:phone} },
-      answers:steps.filter(s=>s.dataset.q&&('required' in s.dataset)).map(s=>({question:s.dataset.q,answer:answers[s.dataset.q]||'[skipped]'})) },
+      answers:orderedAnswers() },
     utm:utm, utm_campaign:utm.utm_campaign||'', utm_term:utm.utm_term||'', utm_content:utm.utm_content||'', utm_source:utm.utm_source||'', utm_medium:utm.utm_medium||'',
     page:location.href.split('?')[0], ua:navigator.userAgent, fbp:(document.cookie.match(/_fbp=([^;]+)/)||[])[1]||'', fbc:(document.cookie.match(/_fbc=([^;]+)/)||[])[1]||''
   };
@@ -413,6 +452,8 @@ form.addEventListener('submit',async e=>{
   track('lead');
   try{ localStorage.setItem('lead_sent',String(Date.now())); }catch(e){}
   sending=false; btn.disabled=false; btn.textContent=BTN_TXT;
+  const ch=prefs["Як зручніше зв'язатися"];
+  if(ch==='Viber'||ch==='Telegram') document.getElementById('finLead').textContent='Адміністратор напише вам у '+ch+' найближчим часом і запропонує зручний час візиту — ще до свят. Гарного дня! ✨';
   show(steps.length-1);
 });
 show(0,false);
