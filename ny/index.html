@@ -6,7 +6,7 @@
 <title>Зустріньте 2027-й з голлівудською усмішкою 🎄</title>
 <meta name="description" content="Новорічна ціна на композитні вініри в Києві: 18 вінірів за 1 день — 39 990 грн. Київ, пров. Лабораторний, 6.">
 <meta property="og:title" content="Зустріньте 2027-й з голлівудською усмішкою 🎄">
-<meta property="og:description" content="18 вінірів за 1 день — 39 990 грн. Київ, пров. Лабораторний, 6.">
+<meta property="og:description" content="18 вінірів за 1 день — 39 990 грн + чистка в подарунок при записі до Нового року. Київ, пров. Лабораторний, 6.">
 <meta property="og:image" content="https://viniry-kyiv.github.io/img/786aa03a.jpg">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#4a0c18">
@@ -51,6 +51,11 @@ h2{font-size:30px;font-weight:700;line-height:1.2;text-align:center;margin-botto
 .benefit{display:inline-flex;align-items:center;gap:14px;background:linear-gradient(135deg,rgba(243,219,166,.16),rgba(216,178,106,.08));border:1px solid rgba(231,194,122,.55);border-radius:12px;padding:14px 18px;margin-bottom:18px;font-weight:700;font-size:15px}
 .benefit .pc{width:34px;height:34px;border-radius:8px;background:rgba(255,217,138,.18);display:grid;place-items:center;font-size:19px}
 .benefit s{color:var(--muted);font-weight:500;margin-left:4px;white-space:nowrap}
+.gift{display:flex;align-items:center;gap:14px;background:linear-gradient(135deg,#c8102e,#8e0c22);border:2px solid var(--gold);border-radius:14px;padding:14px 18px;margin:0 0 18px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.gift .gi{font-size:30px;line-height:1}
+.gift b{display:block;font-size:19px;font-weight:800;color:#fff;line-height:1.25}
+.gift small{display:block;font-size:14px;font-weight:700;color:var(--accent);margin-top:3px;letter-spacing:.02em}
+.fix{display:flex;align-items:flex-start;gap:8px;font-size:15px;font-weight:700;color:var(--accent);margin:-6px 0 16px;line-height:1.4}
 .addr{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);margin-bottom:26px}
 .addr b{color:#fff;font-weight:700}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(180deg,var(--btn2),var(--btn));color:var(--btntxt);border:0;border-radius:10px;padding:18px 40px;font-size:15px;font-weight:800;letter-spacing:.04em;cursor:pointer;text-decoration:none;transition:filter .2s,transform .1s;min-height:56px;box-shadow:0 8px 22px rgba(0,0,0,.28)}
@@ -141,6 +146,8 @@ h2{font-size:30px;font-weight:700;line-height:1.2;text-align:center;margin-botto
   .btn.wide{max-width:none}
   .benefit{margin-bottom:14px}
   .addr{margin-bottom:20px}
+  .gift{padding:12px 14px;margin-bottom:14px} .gift b{font-size:17px} .gift small{font-size:13px} .gift .gi{font-size:26px}
+  .fix{font-size:14px;margin:-4px 0 12px}
   .finish .media{height:auto;max-height:none}
   .finish .media img{height:auto}
   /* телефон: панель зі стрілками йде одразу ПІСЛЯ відповідей, а не поверх них */
@@ -162,6 +169,7 @@ h2{font-size:30px;font-weight:700;line-height:1.2;text-align:center;margin-botto
   .lead{font-size:15px;margin-bottom:10px}
   .benefit{margin-bottom:10px;padding:10px 14px}
   .addr{margin-bottom:12px}
+  .gift{padding:9px 12px;margin-bottom:10px} .gift b{font-size:16px}
 }
 @media (prefers-reduced-motion:reduce){ #snow{display:none} .garland{animation:none} }
 </style>
@@ -179,10 +187,11 @@ h2{font-size:30px;font-weight:700;line-height:1.2;text-align:center;margin-botto
     <div class="body">
       <div class="kicker">✨ ВСТИГНІТЬ ДО НОВОГО РОКУ</div>
       <h1>Зустріньте 2027-й з <em>голлівудською усмішкою</em> 🎄</h1>
+      <div class="gift"><span class="gi">🎁</span><span><b>Чистка зубів у подарунок</b><small>лише при записі до Нового року</small></span></div>
       <p class="lead">✨ 18 вінірів за 1 день
-✨ Форму й відтінок підбираємо під ваше обличчя
-✨ Новорічні фото, на яких хочеться усміхатися</p>
-      <div class="benefit"><span class="pc">🎁</span><span>39 990 грн за 18 вінірів <s>80 000 грн</s></span></div>
+✨ Форму й відтінок підбираємо під ваше обличчя</p>
+      <div class="benefit"><span class="pc">💎</span><span>39 990 грн за 18 вінірів <s>80 000 грн</s></span></div>
+      <div class="fix">🔒 <span>Запишіться до 31.12 — ціну й подарунок зафіксуємо за вами</span></div>
       <div class="addr">📍 <span>Клініка: <b>Київ, пров. Лабораторний, 6</b></span></div>
       <div><button class="btn wide" data-next>ХОЧУ УСМІШКУ ДО СВЯТ</button></div>
       <div class="foot">
@@ -263,7 +272,7 @@ h2{font-size:30px;font-weight:700;line-height:1.2;text-align:center;margin-botto
 <section class="step" data-step="form">
   <div class="qwrap" style="justify-content:center">
     <h2>Куди надіслати запрошення на консультацію?</h2>
-    <p class="desc">🎁 Новорічна ціна: 18 вінірів за 39 990 грн. Залиште контакти — адміністратор зателефонує й підбере зручний час, щоб ви встигли до свят</p>
+    <p class="desc">🎁 18 вінірів за 39 990 грн + чистка в подарунок при записі до Нового року. Залиште контакти — адміністратор зателефонує, зафіксує за вами ціну й подарунок і підбере зручний час</p>
     <div class="formaddr">📍 <span>Клініка: <b>Київ, пров. Лабораторний, 6</b></span></div>
     <form class="form" id="leadForm" novalidate>
       <input class="inp" id="name" name="name" placeholder="Ім'я" autocomplete="given-name" maxlength="60">
@@ -303,7 +312,7 @@ h2{font-size:30px;font-weight:700;line-height:1.2;text-align:center;margin-botto
     <div class="body">
       <h1>Дякуємо! Заявку прийнято 🎄</h1>
       <p class="lead" id="finLead">Адміністратор зателефонує вам найближчим часом і запропонує зручний час візиту — ще до свят. Гарного дня! ✨</p>
-      <div class="benefit"><span class="pc">🎁</span><span>39 990 грн за 18 вінірів</span></div>
+      <div class="benefit"><span class="pc">🎁</span><span>39 990 грн за 18 вінірів + чистка в подарунок</span></div>
       <div class="addr">📍 <span>Чекаємо вас: <b>Київ, пров. Лабораторний, 6</b></span></div>
       <div class="finbtns">
         <a class="btn wide" href="https://www.google.com/maps/search/?api=1&query=%D0%9A%D0%B8%D1%97%D0%B2%2C%20%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B2%D1%83%D0%BB%D0%BE%D0%BA%2C%206" target="_blank" rel="noopener">📍 Як дістатися</a>
@@ -331,6 +340,10 @@ const CFG = {
   pixel: '1018299044180559',
   quiz: 'viniry-kyiv-ny'
 };
+/* 18.12: окремий піксель для кабінету ad7 — оголошення ad7 ведуть на /ny/?px=7 (мітка живе в sessionStorage до кінця візиту) */
+const PXMAP = { '7': '' };   // '' = піксель ad7 ще не створено -> лишається основний
+(function(){ let k=null; try{ k=new URLSearchParams(location.search).get('px'); if(k) sessionStorage.setItem('px_ny',k); else k=sessionStorage.getItem('px_ny'); }catch(e){}
+  if(k && /^\d{6,}$/.test(PXMAP[k]||'')) CFG.pixel = PXMAP[k]; })();
 /* ===== PIXEL (тільки на бойовому домені — тести з localhost не потрапляють у Meta) ===== */
 const PROD = location.hostname === 'viniry-kyiv.github.io';
 if (PROD) {
