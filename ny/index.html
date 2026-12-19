@@ -341,7 +341,7 @@ const CFG = {
   quiz: 'viniry-kyiv-ny'
 };
 /* 18.12: окремий піксель для кабінету ad7 — оголошення ad7 ведуть на /ny/?px=7 (мітка живе в sessionStorage до кінця візиту) */
-const PXMAP = { '7': '' };   // '' = піксель ad7 ще не створено -> лишається основний
+const PXMAP = { '7': '3422780181240216' };   // ad7 «Dental Kyiv ad7»; без мітки або з невідомою -> основний піксель
 (function(){ let k=null; try{ k=new URLSearchParams(location.search).get('px'); if(k) sessionStorage.setItem('px_ny',k); else k=sessionStorage.getItem('px_ny'); }catch(e){}
   if(k && /^\d{6,}$/.test(PXMAP[k]||'')) CFG.pixel = PXMAP[k]; })();
 /* ===== PIXEL (тільки на бойовому домені — тести з localhost не потрапляють у Meta) ===== */
